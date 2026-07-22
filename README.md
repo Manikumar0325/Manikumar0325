@@ -8,12 +8,12 @@ I enjoy exploring datasets, building dashboards, and learning new analytical tec
 
 Skills
 
-Python
-SQL
-Power BI
-Data Analysis
-Data Visualization
-Business Intelligence
+Python,
+SQL,
+Power BI,
+Data Analysis,
+Data Visualization,
+Business Intelligence.
 
 Goals
 
